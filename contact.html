@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Roam</title>
+    <meta name="description" content="Get in touch to book our mobile espresso bar for your next corporate event or private party.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 12rem 0 6rem;
+            text-align: center;
+            background-color: var(--bg-secondary);
+        }
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-header p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 4rem;
+            align-items: flex-start;
+        }
+        .contact-info {
+            background-color: var(--card-bg);
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+        }
+        .contact-info h3 {
+            font-size: 1.75rem;
+            margin-bottom: 2rem;
+            color: var(--accent);
+        }
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        .info-item i {
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-top: 0.25rem;
+        }
+        .info-item h4 {
+            font-family: var(--font-body);
+            font-size: 1.1rem;
+            margin-bottom: 0.25rem;
+        }
+        .info-item p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .contact-form-wrapper {
+            background-color: var(--card-bg);
+            padding: 3rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            box-shadow: var(--shadow);
+        }
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .contact-form label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--text-main);
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form input[type="tel"],
+        .contact-form input[type="date"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            background-color: var(--bg-main);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(196, 154, 69, 0.1);
+        }
+        .contact-form textarea {
+            resize: vertical;
+            min-height: 150px;
+        }
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+            <div class="nav-wrapper">
+                <button class="mobile-menu-close"><i class="ph ph-x"></i></button>
+
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="index.html" class="nav-link">Home <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">Home 1 (Corporate)</a></li>
+                            <li><a href="home2.html">Home 2 (Pop-up)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="dir-toggle" class="icon-btn" aria-label="Toggle Direction">
+                    <span class="dir-text">LTR</span>
+                </button>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-moon theme-icon-dark"></i>
+                    <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
+                </button>
+                <button class="btn btn-primary nav-cta">Book Now</button>
+            </div>
+                    </div>
+            <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
+</div>
+    </header>
+
+    <!-- Section 1: Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Get in Touch</h1>
+            <p>Ready to book your next event or just have a question about our menu? Drop us a line.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Contact Form & Info -->
+    <section class="section-padding">
+        <div class="container contact-grid">
+            
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                
+                <div class="info-item">
+                    <i class="ph ph-map-pin"></i>
+                    <div>
+                        <h4>Headquarters</h4>
+                        <p>123 Coffee Roasters Way<br>San Francisco, CA 94105</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="ph ph-envelope"></i>
+                    <div>
+                        <h4>Email Us</h4>
+                        <p>hello@roam.coffee<br>events@roam.coffee</p>
+                    </div>
+                </div>
+                
+                <div class="info-item">
+                    <i class="ph ph-phone"></i>
+                    <div>
+                        <h4>Call Us</h4>
+                        <p>+1 (555) 123-4567<br>Mon - Fri: 8am - 6pm</p>
+                    </div>
+                </div>
+
+                <div class="info-item" style="margin-top: 2rem;">
+                    <i class="ph ph-share-network"></i>
+                    <div>
+                        <h4>Follow Us</h4>
+                        <div class="social-links" style="margin-top: 0.5rem;">
+                            <a href="#" style="background-color: var(--bg-secondary); color: var(--text-main);"><i class="ph ph-instagram-logo"></i></a>
+                            <a href="#" style="background-color: var(--bg-secondary); color: var(--text-main);"><i class="ph ph-facebook-logo"></i></a>
+                            <a href="#" style="background-color: var(--bg-secondary); color: var(--text-main);"><i class="ph ph-tiktok-logo"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Message sent successfully! We will get back to you soon.');">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="first-name">First Name</label>
+                            <input type="text" id="first-name" required placeholder="Jane">
+                        </div>
+                        <div class="form-group">
+                            <label for="last-name">Last Name</label>
+                            <input type="text" id="last-name" required placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="jane@company.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="(555) 000-0000">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event-date">Estimated Event Date (Optional)</label>
+                        <input type="date" id="event-date">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">How can we help?</label>
+                        <textarea id="message" required placeholder="Tell us about your event, location, and any specific requests..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large btn-full">Send Message</button>
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 3: Service Areas -->
+    <section class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 style="margin-bottom: 1.5rem;">Our Service Areas</h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem;">We proudly bring our mobile espresso bar to events across the greater San Francisco Bay Area. Travel fees may apply for locations outside our standard radius.</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.5rem; max-width: 800px; margin: 0 auto;">
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">San Francisco</div>
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">Marin County</div>
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">East Bay</div>
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">Peninsula</div>
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">South Bay</div>
+                <div style="padding: 1rem; border: 1px solid var(--accent); border-radius: 30px; color: var(--accent); font-weight: 600;">Napa / Sonoma</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Vendor Requirements -->
+    <section class="section-padding">
+        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+            <img src="https://images.unsplash.com/photo-1585909695677-2b0492f96e3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFZlbmRvciUyMFJlcXVpcmVtZW50c3xlbnwwfHwwfHx8MA%3D%3D" alt="Vendor requirements" class="image-placeholder" style="aspect-ratio: 4/3; height: 100%; width: 100%;">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">For Market Organizers</h2>
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">Are you organizing a farmers market, street fair, or public festival? We'd love to join! Roam holds all necessary health permits for temporary food facilities in our service areas.</p>
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">Please email our events team with your vendor application details. We require a 10x10 space and can operate fully self-sufficiently with our whisper-quiet generators.</p>
+                <a href="mailto:events@roam.coffee" class="btn btn-outline">Email Vendor Details</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Newsletter Signup -->
+    <section class="section-padding bg-light">
+        <div class="container text-center" style="max-width: 600px; margin: 0 auto;">
+            <i class="ph ph-envelope-simple-open" style="font-size: 3rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+            <h2>Join the Inner Circle</h2>
+            <p style="color: var(--text-muted); margin-bottom: 2rem;">Subscribe to our newsletter to find out where our cart is popping up next, and receive exclusive offers for private bookings.</p>
+            <form onsubmit="event.preventDefault(); alert('Subscribed!');" style="display: flex; gap: 1rem;">
+                <input type="email" required placeholder="Enter your email" style="flex-grow: 1; padding: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius); font-family: var(--font-body); font-size: 1rem; background-color: var(--card-bg); color: var(--text-main);">
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Section 6: Careers -->
+    <section class="section-padding">
+        <div class="container text-center">
+            <h2 style="margin-bottom: 1.5rem;">Join the Elite Team</h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 2rem;">We are always looking for passionate, experienced baristas to join our expanding mobile fleet. If you love specialty coffee and thrive in fast-paced event environments, we want to hear from you.</p>
+            <a href="mailto:careers@roam.coffee" class="btn btn-primary btn-large">View Open Positions</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+                <p>Bringing the sophisticated cafe experience to your corporate events.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><a href="mailto:hello@roam.coffee"><i class="ph ph-envelope"></i> hello@roam.coffee</a></li>
+                    <li><a href="tel:+15551234567"><i class="ph ph-phone"></i> +1 (555) 123-4567</a></li>
+                    <li><i class="ph ph-map-pin"></i> Based in San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

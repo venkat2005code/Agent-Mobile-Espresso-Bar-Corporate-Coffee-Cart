@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roam | Corporate Coffee Catering</title>
+    <meta name="description" content="Premium mobile espresso bar and tailored corporate catering packages. Get a dynamic quote for your next event.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header (Not counted as one of the 6 sections) -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+            <div class="nav-wrapper">
+                <button class="mobile-menu-close"><i class="ph ph-x"></i></button>
+
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="index.html" class="nav-link">Home <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">Home 1 (Corporate)</a></li>
+                            <li><a href="home2.html">Home 2 (Pop-up)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="dir-toggle" class="icon-btn" aria-label="Toggle Direction">
+                    <span class="dir-text">LTR</span>
+                </button>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-moon theme-icon-dark"></i>
+                    <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
+                </button>
+                <button class="btn btn-primary nav-cta">Book Now</button>
+            </div>
+                    </div>
+            <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
+</div>
+    </header>
+
+    <!-- Section 1: Hero -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Premium Corporate Catering</span>
+                <h1 class="hero-title">Elevate Your Corporate Events with Exceptional Coffee.</h1>
+                <p class="hero-subtitle">We bring the sophisticated cafe experience directly to your office, summit, or off-site with our tailored mobile espresso carts.</p>
+                <div class="hero-actions">
+                    <a href="#quote" class="btn btn-primary btn-large">Get a Quote</a>
+                    <a href="#packages" class="btn btn-outline btn-large">View Packages</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1768508663476-66c16cd52c7d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Q29ycG9yYXRlJTIwZXZlbnQlMjBjb2ZmZWUlMjBjYXJ0fGVufDB8fDB8fHww" alt="Corporate event coffee cart" class="image-placeholder" style="aspect-ratio: 1/1; height: 100%; width: 100%;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Trusted Partners -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Trusted by Industry Leaders</h2>
+                <p>Fueling the teams behind the world's most innovative companies.</p>
+            </div>
+            <div class="logo-strip">
+                <i class="ph ph-google-logo"></i>
+                <i class="ph ph-stripe-logo"></i>
+                <i class="ph ph-spotify-logo"></i>
+                <i class="ph ph-slack-logo"></i>
+                <i class="ph ph-figma-logo"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Corporate Packages -->
+    <section id="packages" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Tailored Corporate Packages</h2>
+                <p>Designed to fit the flow of your business events.</p>
+            </div>
+            <div class="packages-grid">
+                <div class="package-card">
+                    <div class="package-icon"><i class="ph ph-sun-horizon"></i></div>
+                    <h3>The Morning Briefing</h3>
+                    <p class="package-desc">Kickstart your morning meetings with 2 hours of unlimited classic espresso drinks for up to 50 guests.</p>
+                    <ul class="package-features">
+                        <li><i class="ph ph-check-circle"></i> 1 Professional Barista</li>
+                        <li><i class="ph ph-check-circle"></i> Custom Branded Cups (Add-on)</li>
+                        <li><i class="ph ph-check-circle"></i> Setup & Teardown</li>
+                    </ul>
+                </div>
+                <div class="package-card featured-package">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="package-icon"><i class="ph ph-users-three"></i></div>
+                    <h3>The All-Day Conference</h3>
+                    <p class="package-desc">Full 8-hour service keeping your attendees fueled. Includes specialty drinks and premium milk alternatives.</p>
+                    <ul class="package-features">
+                        <li><i class="ph ph-check-circle"></i> 2 Professional Baristas</li>
+                        <li><i class="ph ph-check-circle"></i> Full Menu including Signature Lattes</li>
+                        <li><i class="ph ph-check-circle"></i> Pastry Pairing Options</li>
+                    </ul>
+                </div>
+                <div class="package-card">
+                    <div class="package-icon"><i class="ph ph-martini"></i></div>
+                    <h3>The Evening Social</h3>
+                    <p class="package-desc">Perfect for after-hours networking. Espresso martinis and decaf options for a relaxed atmosphere.</p>
+                    <ul class="package-features">
+                        <li><i class="ph ph-check-circle"></i> Mocktail & Coffee Cocktails</li>
+                        <li><i class="ph ph-check-circle"></i> Elegant Glassware</li>
+                        <li><i class="ph ph-check-circle"></i> Lounge Atmosphere Setup</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Dynamic Quoting Engine -->
+    <section id="quote" class="quote section-padding bg-dark">
+        <div class="container quote-container">
+            <div class="quote-content">
+                <h2>Calculate Your Event Cost</h2>
+                <p>Use our dynamic quoting engine to get an instant estimate for your upcoming corporate event. Customize your package below.</p>
+                
+                <div class="quote-result-card">
+                    <h3>Estimated Quote</h3>
+                    <div class="price-display">
+                        <span class="currency">$</span>
+                        <span id="quote-total">0</span>
+                    </div>
+                    <p class="quote-disclaimer">This is an estimate. Final pricing may vary based on location and specific add-ons.</p>
+                    <button class="btn btn-primary btn-full" onclick="alert('Corporate booking request sent!')">Proceed to Booking</button>
+                </div>
+            </div>
+            
+            <div class="quote-form-wrapper">
+                <form id="quote-form" class="quote-form">
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <input type="range" id="guests" min="20" max="500" step="10" value="50">
+                        <div class="range-value"><span id="guests-val">50</span> Guests</div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="duration">Duration (Hours)</label>
+                        <select id="duration" class="form-select">
+                            <option value="2">2 Hours</option>
+                            <option value="4">4 Hours (Half Day)</option>
+                            <option value="8">8 Hours (Full Day)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="package">Package Tier</label>
+                        <select id="package" class="form-select">
+                            <option value="standard">Standard (Classics only)</option>
+                            <option value="premium">Premium (+ Signatures & Teas)</option>
+                            <option value="elite">Elite (+ Pastries & Branded Cups)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group checkbox-group">
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="addon-branded">
+                            <span class="checkmark"></span>
+                            Custom Branded Cups (+$75)
+                        </label>
+                        <label class="custom-checkbox">
+                            <input type="checkbox" id="addon-pastry">
+                            <span class="checkmark"></span>
+                            Pastry Assortment (+$3/guest)
+                        </label>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Corporate Testimonials -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>What Event Coordinators Say</h2>
+                <p>Don't just take our word for it.</p>
+            </div>
+            <div class="horizontal-scroll-track">
+                <div class="testimonial-card horizontal-scroll-item">
+                    <p class="testimonial-text">"Roam completely changed the dynamic of our annual summit. The coffee was incredible, and the baristas were so professional. Our attendees couldn't stop talking about it!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="ph ph-user"></i></div>
+                        <div class="author-info">
+                            <h4>Sarah Jenkins</h4>
+                            <span>HR Director, TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card horizontal-scroll-item">
+                    <p class="testimonial-text">"We booked the All-Day Conference package for our Q3 planning session. It was flawless. The branded cups were a fantastic touch that the executives loved."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="ph ph-user"></i></div>
+                        <div class="author-info">
+                            <h4>Marcus Chen</h4>
+                            <span>Event Manager, GlobalCorp</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Corporate FAQ -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Frequently Asked Questions</h2>
+                <p>Everything you need to know about booking us for your office.</p>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">What are your power requirements? <i class="ph ph-caret-down"></i></div>
+                    <div class="faq-answer" style="display: none;">We require a dedicated 20-amp, 110v circuit to run our commercial espresso machines safely. If power is not available, we can provide a silent generator for outdoor events.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How early do you arrive for setup? <i class="ph ph-caret-down"></i></div>
+                    <div class="faq-answer" style="display: none;">Our baristas arrive 1 hour prior to the service start time to ensure the machine is heated and the espresso is perfectly dialed in.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer dairy-free alternatives? <i class="ph ph-caret-down"></i></div>
+                    <div class="faq-answer" style="display: none;">Absolutely! All of our corporate packages include premium Oat and Almond milk options at no additional cost.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+   
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+                <p>Bringing the sophisticated cafe experience to your corporate events.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><a href="mailto:hello@roam.coffee"><i class="ph ph-envelope"></i> hello@roam.coffee</a></li>
+                    <li><a href="tel:+15551234567"><i class="ph ph-phone"></i> +1 (555) 123-4567</a></li>
+                    <li><i class="ph ph-map-pin"></i> Based in San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

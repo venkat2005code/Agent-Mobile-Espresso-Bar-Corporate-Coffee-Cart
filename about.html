@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Roam</title>
+    <meta name="description" content="Learn about Roam's mission, our ethically sourced beans, and the master baristas behind your favorite mobile coffee cart.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific Styles for About Page */
+        .page-header {
+            padding: 12rem 0 6rem;
+            text-align: center;
+            background-color: var(--bg-secondary);
+        }
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+        .page-header p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .story-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .story-image {
+            width: 100%;
+            aspect-ratio: 4/3;
+            background: linear-gradient(135deg, var(--border-color) 0%, var(--bg-secondary) 100%);
+            border-radius: var(--radius-lg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 6rem;
+            color: var(--accent);
+            box-shadow: var(--shadow);
+        }
+        .story-content h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .story-content p {
+            font-size: 1.1rem;
+            color: var(--text-muted);
+            margin-bottom: 1.5rem;
+        }
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .philosophy-card {
+            text-align: center;
+            padding: 2.5rem;
+            background-color: var(--card-bg);
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+        .philosophy-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: var(--accent);
+        }
+        .philosophy-card i {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+        .philosophy-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        @media (max-width: 768px) {
+            .story-grid {
+                grid-template-columns: 1fr;
+            }
+            .philosophy-grid {
+                grid-template-columns: 1fr;
+            }
+            .page-header h1 {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+            <div class="nav-wrapper">
+                <button class="mobile-menu-close"><i class="ph ph-x"></i></button>
+
+            
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="index.html" class="nav-link">Home <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">Home 1 (Corporate)</a></li>
+                            <li><a href="home2.html">Home 2 (Pop-up)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="dir-toggle" class="icon-btn" aria-label="Toggle Direction">
+                    <span class="dir-text">LTR</span>
+                </button>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-moon theme-icon-dark"></i>
+                    <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
+                </button>
+                <button class="btn btn-primary nav-cta">Book Now</button>
+            </div>
+                    </div>
+            <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
+</div>
+    </header>
+
+    <!-- Section 1: Page Header -->
+    <section class="hero-full-bleed">
+        <img src="https://plus.unsplash.com/premium_photo-1661483274301-ff1c4f3b5f7a?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8RWxldmF0aW5nJTIwdGhlJTIwbW9iaWxlJTIwY29mZmVlJTIwZXhwZXJpZW5jZSUyQyUyMG9uZSUyMHBlcmZlY3QlMjBzaG90JTIwYXQlMjBhJTIwdGltZS58ZW58MHx8MHx8fDA%3D" alt="Roam aesthetic background" class="image-placeholder">
+        <div class="container">
+            <h1>Our Story</h1>
+            <p>Elevating the mobile coffee experience, one perfect shot at a time.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: Our Story -->
+    <section class="section-padding">
+        <div class="container story-grid">
+            <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Q29mZmVlJTIwYmVhbnN8ZW58MHx8MHx8fDA%3D" alt="Coffee beans" class="image-placeholder" style="aspect-ratio: 4/3; width: 100%;">
+            <div class="story-content">
+                <h2>Born from a Passion for Quality</h2>
+                <p>Founded in 2026, Roam started with a simple belief: you shouldn't have to compromise on coffee quality just because you're away from a cafe. Whether you're at a corporate summit, a bustling festival, or celebrating your wedding day, exceptional coffee should be within reach.</p>
+                <p>Our team of master baristas brings decades of collective experience from the specialty coffee industry. We designed our custom mobile carts to be visually stunning, perfectly matching the aesthetic of high-end events while housing state-of-the-art Italian espresso machines.</p>
+                <p>Today, we proudly serve the San Francisco Bay Area, turning ordinary breaks into extraordinary experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: Our Philosophy -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>The Elite Standard</h2>
+                <p>What makes our coffee service truly exceptional.</p>
+            </div>
+            <div class="philosophy-grid">
+                <div class="philosophy-card">
+                    <i class="ph ph-plant"></i>
+                    <h3>Ethical Sourcing</h3>
+                    <p>We partner exclusively with local roasters who source beans directly from sustainable farms. Every cup supports fair wages and environmental stewardship.</p>
+                </div>
+                <div class="philosophy-card">
+                    <i class="ph ph-drop"></i>
+                    <h3>Master Craft</h3>
+                    <p>Great coffee is an art and a science. Our baristas meticulously dial in the grind, measure every dose, and steam milk to velvety perfection.</p>
+                </div>
+                <div class="philosophy-card">
+                    <i class="ph ph-handshake"></i>
+                    <h3>Premium Service</h3>
+                    <p>We do more than pour drinks; we curate an experience. From custom menus to branded cups, our service is tailored to elevate your specific event.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Meet the Team -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Meet the Baristas</h2>
+                <p>The masters behind the espresso machines.</p>
+            </div>
+            <div class="profile-grid">
+                <div class="profile-card">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2VvfGVufDB8fDB8fHww" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                    
+                    <h3>Alex Rivera</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Lead Roaster & Founder</p>
+                    <p>With 10 years in specialty coffee, Alex ensures every shot pulled on the cart meets cafe standards.</p>
+                </div>
+                <div class="profile-card">
+                    <img src="https://images.unsplash.com/photo-1559718062-361155fad299?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                    
+                    <h3>Sam Taylor</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Head of Events</p>
+                    <p>Sam coordinates logistics to make sure our carts arrive on time and look absolutely pristine.</p>
+                </div>
+                <div class="profile-card">
+                    <img src="https://images.unsplash.com/photo-1637684666772-1f215bfd0f5d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                   
+                    <h3>Jamie Lo</h3>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem;">Latte Art Specialist</p>
+                    <p>An award-winning latte artist who brings visual perfection to every single cup served.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Sourcing Partners -->
+    <section class="section-padding bg-light">
+        <div class="container story-grid" style="direction: ltr;">
+            <div class="story-content">
+                <h2>Our Sourcing Partners</h2>
+                <p>We believe great coffee starts long before it reaches our carts. We work directly with small-batch roasters in the Bay Area who have direct-trade relationships with farmers in Colombia, Ethiopia, and Guatemala.</p>
+                <p>By paying above Fair Trade minimums, we ensure that the farmers who grow our coffee can invest in their communities and sustainable agricultural practices.</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1516738901171-8eb4fc13bd20?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8R2xvYmFsJTIwc291cmNpbmclMjBwYXJ0bmVyc3xlbnwwfHwwfHx8MA%3D%3D" alt="Global sourcing partners" class="image-placeholder" style="aspect-ratio: 1/1; height: 100%;">
+        </div>
+    </section>
+
+    <!-- Section 6: Sustainability -->
+    <section class="section-padding">
+        <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
+            <i class="ph ph-leaf" style="font-size: 4rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Our Sustainability Commitment</h2>
+            <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.8;">We love coffee, but we love our planet more. Every Roam cart operates as a zero-waste facility. All our cups, lids, and straws are 100% compostable. Our coffee grounds are donated to local community gardens for composting. It's premium coffee without the environmental compromise.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+                <p>Bringing the sophisticated cafe experience to your corporate events.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><a href="mailto:hello@roam.coffee"><i class="ph ph-envelope"></i> hello@roam.coffee</a></li>
+                    <li><a href="tel:+15551234567"><i class="ph ph-phone"></i> +1 (555) 123-4567</a></li>
+                    <li><i class="ph ph-map-pin"></i> Based in San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
