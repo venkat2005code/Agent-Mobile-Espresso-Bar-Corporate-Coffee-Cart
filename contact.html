@@ -113,6 +113,47 @@
             grid-template-columns: 1fr 1fr;
             gap: 1.5rem;
         }
+        .faq-section {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .faq-item {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius);
+            margin-bottom: 1rem;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+        .faq-item summary {
+            padding: 1.5rem;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--text-main);
+        }
+        .faq-item summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-item summary:after {
+            content: '+';
+            font-size: 1.5rem;
+            color: var(--accent);
+            transition: transform 0.3s ease;
+        }
+        .faq-item[open] summary:after {
+            transform: rotate(45deg);
+        }
+        .faq-content {
+            padding: 0 1.5rem 1.5rem;
+            color: var(--text-muted);
+            line-height: 1.6;
+            font-size: 1rem;
+        }
         @media (max-width: 768px) {
             .contact-grid {
                 grid-template-columns: 1fr;
@@ -145,7 +186,17 @@
                         </ul>
                     </li>
                     <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="packages.html" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="wedding.html" class="nav-link">Weddings</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Explore <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#menu">Our Menu</a></li>
+                            <li><a href="index.html#booking-process">Booking Process</a></li>
+                            <li><a href="index.html#gallery">Past Events</a></li>
+                            <li><a href="contact.html#service-areas">Service Areas</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -158,7 +209,7 @@
                     <i class="ph ph-moon theme-icon-dark"></i>
                     <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
                 </button>
-                <button class="btn btn-primary nav-cta">Book Now</button>
+                <a href="contact.html" class="btn btn-primary nav-cta">Book Now</a>
             </div>
                     </div>
             <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
@@ -260,8 +311,34 @@
         </div>
     </section>
 
+    <!-- Section 2.5: FAQ Section -->
+    <section class="section-padding">
+        <div class="container text-center">
+            <h2 style="margin-bottom: 1.5rem;">Frequently Asked Questions</h2>
+            <p style="color: var(--text-muted); margin-bottom: 3rem;">Got questions? We've got answers to help you plan the perfect coffee experience.</p>
+        </div>
+        <div class="container faq-section text-left">
+            <details class="faq-item">
+                <summary>How far in advance should I book?</summary>
+                <div class="faq-content">We recommend booking at least 3-4 weeks in advance, especially during the busy wedding and holiday seasons. However, feel free to reach out for last-minute requests, and we'll do our best to accommodate you!</div>
+            </details>
+            <details class="faq-item">
+                <summary>Do you provide everything needed to serve?</summary>
+                <div class="faq-content">Yes! We provide the espresso machines, grinders, sustainably-sourced coffee beans, alternative milks, cups, lids, and professional baristas. We just need a power outlet and a small space to set up.</div>
+            </details>
+            <details class="faq-item">
+                <summary>Can you create custom drink menus?</summary>
+                <div class="faq-content">Absolutely. Whether it's a signature "Bride & Groom" latte or a specialty mocktail for your corporate event, we love working with you to design a personalized menu that fits your theme.</div>
+            </details>
+            <details class="faq-item">
+                <summary>What are your power requirements?</summary>
+                <div class="faq-content">Our standard cart requires a dedicated 20-amp circuit (standard 110v outlet). If power is not available at your location, we can provide a whisper-quiet generator for an additional fee.</div>
+            </details>
+        </div>
+    </section>
+
     <!-- Section 3: Service Areas -->
-    <section class="section-padding bg-light">
+    <section id="service-areas" class="section-padding bg-light">
         <div class="container text-center">
             <h2 style="margin-bottom: 1.5rem;">Our Service Areas</h2>
             <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 3rem;">We proudly bring our mobile espresso bar to events across the greater San Francisco Bay Area. Travel fees may apply for locations outside our standard radius.</p>
@@ -279,8 +356,8 @@
 
     <!-- Section 4: Vendor Requirements -->
     <section class="section-padding">
-        <div class="container" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
-            <img src="https://images.unsplash.com/photo-1585909695677-2b0492f96e3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFZlbmRvciUyMFJlcXVpcmVtZW50c3xlbnwwfHwwfHx8MA%3D%3D" alt="Vendor requirements" class="image-placeholder" style="aspect-ratio: 4/3; height: 100%; width: 100%;">
+        <div class="container vendor-grid">
+            <img src="https://images.unsplash.com/photo-1585909695677-2b0492f96e3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFZlbmRvciUyMFJlcXVpcmVtZW50c3xlbnwwfHwwfHx8MA%3D%3D" alt="Vendor requirements" class="image-placeholder" style="aspect-ratio: 4/3; width: 100%; object-fit: cover;">
             <div>
                 <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">For Market Organizers</h2>
                 <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">Are you organizing a farmers market, street fair, or public festival? We'd love to join! Roam holds all necessary health permits for temporary food facilities in our service areas.</p>
@@ -296,7 +373,7 @@
             <i class="ph ph-envelope-simple-open" style="font-size: 3rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
             <h2>Join the Inner Circle</h2>
             <p style="color: var(--text-muted); margin-bottom: 2rem;">Subscribe to our newsletter to find out where our cart is popping up next, and receive exclusive offers for private bookings.</p>
-            <form onsubmit="event.preventDefault(); alert('Subscribed!');" style="display: flex; gap: 1rem;">
+            <form onsubmit="event.preventDefault(); alert('Subscribed!');" class="newsletter-form">
                 <input type="email" required placeholder="Enter your email" style="flex-grow: 1; padding: 1rem; border: 1px solid var(--border-color); border-radius: var(--radius); font-family: var(--font-body); font-size: 1rem; background-color: var(--card-bg); color: var(--text-main);">
                 <button type="submit" class="btn btn-primary">Subscribe</button>
             </form>
@@ -329,7 +406,12 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="wedding.html">Wedding Cart</a></li>
+                    <li><a href="index.html#menu">Our Menu</a></li>
+                    <li><a href="index.html#booking-process">Booking Process</a></li>
+                    <li><a href="index.html#gallery">Past Events</a></li>
+                    <li><a href="contact.html#service-areas">Service Areas</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>

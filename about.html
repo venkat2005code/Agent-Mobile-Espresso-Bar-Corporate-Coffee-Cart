@@ -76,9 +76,8 @@
             box-shadow: var(--shadow);
             border-color: var(--accent);
         }
-        .philosophy-card i {
-            font-size: 3rem;
-            color: var(--accent);
+        .philosophy-icon {
+            height: 64px;
             margin-bottom: 1.5rem;
             display: inline-block;
         }
@@ -118,7 +117,17 @@
                         </ul>
                     </li>
                     <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="packages.html" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="wedding.html" class="nav-link">Weddings</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Explore <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#menu">Our Menu</a></li>
+                            <li><a href="index.html#booking-process">Booking Process</a></li>
+                            <li><a href="index.html#gallery">Past Events</a></li>
+                            <li><a href="contact.html#service-areas">Service Areas</a></li>
+                        </ul>
+                    </li>
                     <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
                 </ul>
             </nav>
@@ -131,7 +140,7 @@
                     <i class="ph ph-moon theme-icon-dark"></i>
                     <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
                 </button>
-                <button class="btn btn-primary nav-cta">Book Now</button>
+                <a href="contact.html" class="btn btn-primary nav-cta">Book Now</a>
             </div>
                     </div>
             <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
@@ -169,17 +178,17 @@
             </div>
             <div class="philosophy-grid">
                 <div class="philosophy-card">
-                    <i class="ph ph-plant"></i>
+                    <img src="https://img.icons8.com/fluency/96/plant-under-sun.png" alt="Ethical Sourcing" class="philosophy-icon">
                     <h3>Ethical Sourcing</h3>
                     <p>We partner exclusively with local roasters who source beans directly from sustainable farms. Every cup supports fair wages and environmental stewardship.</p>
                 </div>
                 <div class="philosophy-card">
-                    <i class="ph ph-drop"></i>
+                    <img src="https://img.icons8.com/fluency/96/coffee.png" alt="Master Craft" class="philosophy-icon">
                     <h3>Master Craft</h3>
                     <p>Great coffee is an art and a science. Our baristas meticulously dial in the grind, measure every dose, and steam milk to velvety perfection.</p>
                 </div>
                 <div class="philosophy-card">
-                    <i class="ph ph-handshake"></i>
+                    <img src="https://img.icons8.com/fluency/96/handshake.png" alt="Premium Service" class="philosophy-icon">
                     <h3>Premium Service</h3>
                     <p>We do more than pour drinks; we curate an experience. From custom menus to branded cups, our service is tailored to elevate your specific event.</p>
                 </div>
@@ -196,21 +205,21 @@
             </div>
             <div class="profile-grid">
                 <div class="profile-card">
-                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2VvfGVufDB8fDB8fHww" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8Y2VvfGVufDB8fDB8fHww" alt="Alex Rivera" class="image-placeholder" style="height: 320px; width: 100%; object-fit: cover; margin-bottom: 1.5rem; border-radius: var(--radius);">
                     
                     <h3>Alex Rivera</h3>
                     <p style="color: var(--text-muted); margin-bottom: 1rem;">Lead Roaster & Founder</p>
                     <p>With 10 years in specialty coffee, Alex ensures every shot pulled on the cart meets cafe standards.</p>
                 </div>
                 <div class="profile-card">
-                    <img src="https://images.unsplash.com/photo-1559718062-361155fad299?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                    <img src="https://images.unsplash.com/photo-1559718062-361155fad299?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Sam Taylor" class="image-placeholder" style="height: 320px; width: 100%; object-fit: cover; margin-bottom: 1.5rem; border-radius: var(--radius);">
                     
                     <h3>Sam Taylor</h3>
                     <p style="color: var(--text-muted); margin-bottom: 1rem;">Head of Events</p>
                     <p>Sam coordinates logistics to make sure our carts arrive on time and look absolutely pristine.</p>
                 </div>
                 <div class="profile-card">
-                    <img src="https://images.unsplash.com/photo-1637684666772-1f215bfd0f5d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Team member" class="image-placeholder" style="height: 250px; margin-bottom: 1rem; border-radius: var(--radius);">
+                    <img src="https://images.unsplash.com/photo-1637684666772-1f215bfd0f5d?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGNlb3xlbnwwfHwwfHx8MA%3D%3D" alt="Jamie Lo" class="image-placeholder" style="height: 320px; width: 100%; object-fit: cover; margin-bottom: 1.5rem; border-radius: var(--radius);">
                    
                     <h3>Jamie Lo</h3>
                     <p style="color: var(--text-muted); margin-bottom: 1rem;">Latte Art Specialist</p>
@@ -258,7 +267,12 @@
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html">About Us</a></li>
-                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="wedding.html">Wedding Cart</a></li>
+                    <li><a href="index.html#menu">Our Menu</a></li>
+                    <li><a href="index.html#booking-process">Booking Process</a></li>
+                    <li><a href="index.html#gallery">Past Events</a></li>
+                    <li><a href="contact.html#service-areas">Service Areas</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
             </div>

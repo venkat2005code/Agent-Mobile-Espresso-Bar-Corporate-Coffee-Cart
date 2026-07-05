@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packages | Roam</title>
+    <meta name="description"
+        content="Explore our premium corporate coffee packages and private event mobile cart services.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .page-header {
+            padding: 12rem 0 6rem;
+            text-align: center;
+            background-color: var(--bg-secondary);
+        }
+
+        .page-header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .page-header p {
+            font-size: 1.25rem;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .branding-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .branding-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .branding-item i {
+            font-size: 2.5rem;
+            color: var(--accent);
+        }
+
+        .branding-item h3 {
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+            <div class="nav-wrapper">
+                <button class="mobile-menu-close"><i class="ph ph-x"></i></button>
+
+
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item dropdown">
+                            <a href="index.html" class="nav-link">Home <i class="ph ph-caret-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="index.html">Home 1 (Corporate)</a></li>
+                                <li><a href="home2.html">Home 2 (Pop-up)</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                        <li class="nav-item"><a href="packages.html" class="nav-link">Packages</a></li>
+                        <li class="nav-item"><a href="wedding.html" class="nav-link">Weddings</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#" class="nav-link">Explore <i class="ph ph-caret-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="index.html#menu">Our Menu</a></li>
+                                <li><a href="index.html#booking-process">Booking Process</a></li>
+                                <li><a href="index.html#gallery">Past Events</a></li>
+                                <li><a href="contact.html#service-areas">Service Areas</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header-actions">
+                    <button id="dir-toggle" class="icon-btn" aria-label="Toggle Direction">
+                        <span class="dir-text">LTR</span>
+                    </button>
+                    <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                        <i class="ph ph-moon theme-icon-dark"></i>
+                        <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
+                    </button>
+                    <a href="contact.html" class="btn btn-primary nav-cta">Book Now</a>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
+        </div>
+    </header>
+
+    <!-- Section 1: Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Elevating Every Event</h1>
+            <p>Go beyond a simple cup of coffee. Discover the premium details and custom options that make our mobile
+                service exceptional.</p>
+        </div>
+    </section>
+
+    <!-- Section 2: The Guest Experience -->
+    <section class="section-padding">
+        <div class="container" style="text-align: center; max-width: 800px; margin: 0 auto;">
+            <i class="ph ph-star" style="font-size: 4rem; color: var(--accent); margin-bottom: 1.5rem;"></i>
+            <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">The Guest Experience</h2>
+            <p style="font-size: 1.1rem; color: var(--text-muted); line-height: 1.8;">When your guests walk up to our
+                cart, they aren't just getting a quick caffeine fix. They are greeted by a knowledgeable, friendly
+                barista ready to craft a personalized beverage. From the elegant display of syrups to the satisfying
+                sound of milk steaming, the entire interaction is designed to mimic a high-end, boutique cafe. We ensure
+                wait times are minimized while quality remains uncompromised.</p>
+        </div>
+    </section>
+
+    <!-- Section 3: Custom Branding -->
+    <section class="section-padding bg-light">
+        <div class="container zig-zag-row">
+            <img src="https://plus.unsplash.com/premium_photo-1726768904347-1e592496902b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29mZWUlMjBDdXN0b20lMjBicmFuZGluZyUyMGRldGFpbHN8ZW58MHx8MHx8fDA%3D" alt="Custom branding details" class="image-placeholder" style="aspect-ratio: 1/1; width: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+            <div>
+                <span class="badge" style="background-color: transparent; border: 1px solid var(--accent); color: var(--accent);">Your Brand Here</span>
+                <h2 style="font-size: 2.5rem; margin-top: 1rem; margin-bottom: 2rem;">Custom Branding</h2>
+                <div class="branding-item" style="display: flex; gap: 1.5rem; margin-bottom: 2rem;">
+                    <i class="ph ph-coffee" style="font-size: 2.5rem; color: var(--accent); flex-shrink: 0;"></i>
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">Custom Cups & Sleeves</h3>
+                        <p style="color: var(--text-muted); margin: 0;">Put your logo directly in the hands of your attendees. We can coordinate custom printing on all hot cups or kraft sleeves.</p>
+                    </div>
+                </div>
+                <div class="branding-item" style="display: flex; gap: 1.5rem; margin-bottom: 2rem;">
+                    <i class="ph ph-chalkboard-teacher" style="font-size: 2.5rem; color: var(--accent); flex-shrink: 0;"></i>
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">Branded Cart Signage</h3>
+                        <p style="color: var(--text-muted); margin: 0;">Our carts feature interchangeable magnetic panels and a custom acrylic menu board where your company's branding can take center stage.</p>
+                    </div>
+                </div>
+                <div class="branding-item" style="display: flex; gap: 1.5rem;">
+                    <i class="ph ph-signature" style="font-size: 2.5rem; color: var(--accent); flex-shrink: 0;"></i>
+                    <div>
+                        <h3 style="margin-bottom: 0.5rem;">Signature Drink Names</h3>
+                        <p style="color: var(--text-muted); margin: 0;">Hosting a product launch? Let us rename our specialty lattes to match your theme or brand language.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Pastry & Food Pairings -->
+    <section class="section-padding">
+        <div class="container zig-zag-row reverse">
+            <img src="https://plus.unsplash.com/premium_photo-1673282160288-9d5381f471af?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8UGFzdHJ5JTIwcGFpcmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+                alt="Pastry pairing examples" class="image-placeholder" style="aspect-ratio: 1/1; height: 100%;">
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 1.5rem;">Artisan Pastry Pairings</h2>
+                <p style="font-size: 1.1rem; color: var(--text-muted); margin-bottom: 1.5rem;">Coffee and pastries are a
+                    timeless combination. We've partnered with award-winning local bakeries to offer a curated selection
+                    of baked goods alongside our espresso service.</p>
+                <ul style="list-style: none; padding: 0;">
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 1rem;"><i class="ph ph-check-circle"
+                            style="color: var(--accent);"></i> <span>Classic Butter & Almond Croissants</span></li>
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 1rem;"><i class="ph ph-check-circle"
+                            style="color: var(--accent);"></i> <span>Gluten-Free & Vegan Muffins</span></li>
+                    <li style="display: flex; gap: 0.5rem; margin-bottom: 1rem;"><i class="ph ph-check-circle"
+                            style="color: var(--accent);"></i> <span>Gourmet Biscotti for Dipping</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: Equipment & Setup -->
+    <section class="section-padding bg-light">
+        <div class="container text-center">
+            <h2 style="margin-bottom: 3rem;">Technical & Setup Requirements</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <div
+                    style="background-color: var(--card-bg); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+                    <i class="ph ph-plug" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Power Needs</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">1 dedicated 110V/20A circuit per espresso
+                        machine. Generators available for outdoor events.</p>
+                </div>
+                <div
+                    style="background-color: var(--card-bg); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+                    <i class="ph ph-arrows-out-line-vertical"
+                        style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Space</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">A minimum footprint of 6ft x 6ft is required
+                        for the cart and barista maneuvering space.</p>
+                </div>
+                <div
+                    style="background-color: var(--card-bg); padding: 2rem; border-radius: var(--radius-lg); border: 1px solid var(--border-color);">
+                    <i class="ph ph-timer" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Timing</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem;">We arrive 60-90 minutes prior to service
+                        time for setup and machine calibration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact" class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+                <p>Bringing the sophisticated cafe experience to your corporate events.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="wedding.html">Wedding Cart</a></li>
+                    <li><a href="index.html#menu">Our Menu</a></li>
+                    <li><a href="index.html#booking-process">Booking Process</a></li>
+                    <li><a href="index.html#gallery">Past Events</a></li>
+                    <li><a href="contact.html#service-areas">Service Areas</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><a href="mailto:hello@roam.coffee"><i class="ph ph-envelope"></i> hello@roam.coffee</a></li>
+                    <li><a href="tel:+15551234567"><i class="ph ph-phone"></i> +1 (555) 123-4567</a></li>
+                    <li><i class="ph ph-map-pin"></i> Based in San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

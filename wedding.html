@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roam | Wedding Espresso Cart</title>
+    <meta name="description" content="Elegant mobile espresso bar for weddings. Add a touch of craft coffee to your special day.">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+            <div class="nav-wrapper">
+                <button class="mobile-menu-close"><i class="ph ph-x"></i></button>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item dropdown">
+                        <a href="index.html" class="nav-link">Home <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html">Home 1 (Corporate)</a></li>
+                            <li><a href="home2.html">Home 2 (Pop-up)</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="packages.html" class="nav-link">Packages</a></li>
+                    <li class="nav-item"><a href="wedding.html" class="nav-link active">Weddings</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">Explore <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="index.html#menu">Our Menu</a></li>
+                            <li><a href="index.html#booking-process">Booking Process</a></li>
+                            <li><a href="index.html#gallery">Past Events</a></li>
+                            <li><a href="contact.html#service-areas">Service Areas</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button id="dir-toggle" class="icon-btn" aria-label="Toggle Direction">
+                    <span class="dir-text">LTR</span>
+                </button>
+                <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+                    <i class="ph ph-moon theme-icon-dark"></i>
+                    <i class="ph ph-sun theme-icon-light" style="display: none;"></i>
+                </button>
+                <a href="contact.html" class="btn btn-primary nav-cta">Book Now</a>
+            </div>
+            </div>
+            <button class="mobile-menu-toggle"><i class="ph ph-list"></i></button>
+        </div>
+    </header>
+
+    <!-- Section 1: Hero -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=2069&auto=format&fit=crop');">
+        <div class="container hero-container">
+            <span class="badge">Bridal Favorite</span>
+            <h1 class="hero-title">Elegant Espresso for Your Special Day</h1>
+            <p class="hero-subtitle">Elevate your wedding reception, cocktail hour, or morning-after brunch with a premium craft coffee experience your guests will love.</p>
+            <div class="hero-actions">
+                <a href="contact.html#quote" class="btn btn-primary btn-large">Get a Wedding Quote</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Why Book Us -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Why Book a Coffee Cart?</h2>
+                <p>The perfect touch of warmth and energy for any wedding.</p>
+            </div>
+            <div class="contact-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                <div class="contact-card text-center">
+                    <i class="ph ph-martini" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Signature Drinks</h3>
+                    <p class="text-muted">Create custom "His & Hers" or "Bride & Groom" signature lattes to add a personalized touch to your menu.</p>
+                </div>
+                <div class="contact-card text-center">
+                    <i class="ph ph-speaker-none" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Whisper Quiet</h3>
+                    <p class="text-muted">Our carts are completely self-sufficient and run silently, ensuring no interruptions during speeches or toasts.</p>
+                </div>
+                <div class="contact-card text-center">
+                    <i class="ph ph-camera" style="font-size: 3rem; color: var(--accent); margin-bottom: 1rem;"></i>
+                    <h3>Aesthetic Setup</h3>
+                    <p class="text-muted">Elegant, minimalist cart design that blends seamlessly with your wedding decor, perfect for photos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Wedding Package -->
+    <section class="section-padding">
+        <div class="container zig-zag-row">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=1937&auto=format&fit=crop" alt="Latte art being poured" class="image-placeholder" style="aspect-ratio: 1/1; width: 100%; object-fit: cover; border-radius: var(--radius-lg);">
+            <div>
+                <span class="badge" style="background-color: transparent; border: 1px solid var(--accent); color: var(--accent);">The Wedding Package</span>
+                <h2 style="margin-top: 1rem;">Complete Coffee Catering</h2>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Everything you need for a flawless coffee service. We handle the logistics, so you can enjoy your day.</p>
+                <ul class="package-features" style="list-style: none; padding: 0;">
+                    <li><i class="ph ph-check-circle"></i> 2 Professional Baristas</li>
+                    <li><i class="ph ph-check-circle"></i> 2 Hours of Unlimited Service</li>
+                    <li><i class="ph ph-check-circle"></i> Full Espresso Menu (Lattes, Cappuccinos, etc.)</li>
+                    <li><i class="ph ph-check-circle"></i> Alternative Milks Included (Oat, Almond)</li>
+                    <li><i class="ph ph-check-circle"></i> Elegant Floral or Custom Cart Decor</li>
+                </ul>
+                <div style="margin-top: 2rem;">
+                    <strong style="font-size: 1.25rem;">Starting at $750</strong>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: Testimonial -->
+    <section class="section-padding bg-dark">
+        <div class="container text-center" style="max-width: 800px; margin: 0 auto;">
+            <i class="ph ph-quotes" style="font-size: 4rem; color: var(--accent); opacity: 0.5; margin-bottom: 1rem;"></i>
+            <h3 style="font-family: var(--font-body); font-weight: 400; font-style: italic; line-height: 1.6; margin-bottom: 2rem;">"Having Roam at our wedding was one of the best decisions we made. The coffee was incredible, the cart looked gorgeous next to our floral arrangements, and our guests couldn't stop raving about the signature 'Bride & Groom' lattes!"</h3>
+            <div style="display: flex; align-items: center; justify-content: center; gap: 1rem;">
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=150&auto=format&fit=crop" alt="Bride" style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+                <div style="text-align: left;">
+                    <strong style="display: block;">Emily & James</strong>
+                    <span style="color: var(--text-muted); font-size: 0.9rem;">Napa Valley Wedding</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><img src="logo.png" alt="Roam Logo" class="logo-img"> Roam</a>
+                <p>Bringing the sophisticated cafe experience to your corporate events and weddings.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="wedding.html">Wedding Cart</a></li>
+                    <li><a href="index.html#booking-process">Booking Process</a></li>
+                    <li><a href="index.html#gallery">Past Events</a></li>
+                    <li><a href="contact.html#service-areas">Service Areas</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><a href="mailto:hello@roam.coffee"><i class="ph ph-envelope"></i> hello@roam.coffee</a></li>
+                    <li><a href="tel:+15551234567"><i class="ph ph-phone"></i> +1 (555) 123-4567</a></li>
+                    <li><i class="ph ph-map-pin"></i> Based in San Francisco, CA</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Roam. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
