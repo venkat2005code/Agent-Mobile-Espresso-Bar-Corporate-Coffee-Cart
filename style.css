@@ -145,6 +145,30 @@ ul {
     color: var(--bg-main);
 }
 
+/* Outline button used ON the dark hero background — always white, regardless of theme */
+.btn-hero-outline,
+a.btn-hero-outline,
+a.btn-hero-outline:link,
+a.btn-hero-outline:visited {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: 2px solid #ffffff !important;
+    color: #ffffff !important;
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.btn-hero-outline:hover,
+a.btn-hero-outline:hover {
+    background-color: rgba(255, 255, 255, 0.22);
+    border-color: #ffffff !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(255, 255, 255, 0.15);
+}
+
 .btn-large {
     padding: 1rem 2rem;
     font-size: 1.125rem;
@@ -220,7 +244,7 @@ ul {
     align-items: center;
 }
 
-@media (min-width: 769px) {
+@media (min-width: 1025px) {
     .main-nav {
         position: absolute;
         left: 50%;
@@ -376,6 +400,61 @@ ul {
     display: flex;
     justify-content: center;
     gap: 1rem;
+}
+
+.success-metrics {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+    margin-top: 3rem;
+    padding: 0;
+    background: var(--card-bg);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 40px rgba(44, 30, 22, 0.18);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    color: var(--text-main);
+}
+
+.metric-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+    padding: 1.5rem 2rem;
+    border-right: 1px solid var(--border-color);
+    background: var(--card-bg);
+}
+
+.metric-item:last-child {
+    border-right: none;
+}
+
+.metric-number {
+    font-family: var(--font-heading);
+    font-size: 2.25rem;
+    font-weight: 700;
+    /* explicit colors so light/dark modes always contrast on white/dark card bg */
+    color: #A88133;
+    line-height: 1;
+    margin-bottom: 0.35rem;
+}
+
+[data-theme="dark"] .metric-number {
+    color: var(--accent);
+}
+
+.metric-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    /* explicitly dark label in light mode for contrast on white card */
+    color: #4A3B33;
+    font-weight: 700;
+}
+
+[data-theme="dark"] .metric-label {
+    color: var(--text-muted);
 }
 
 .hero-image-placeholder {
@@ -1070,7 +1149,7 @@ input[type="range"] {
 }
 
 @media (max-width: 1024px) {
-    .header-container { flex-wrap: wrap; justify-content: space-between; }
+    .header-container { align-items: center; justify-content: space-between; }
     
     .mobile-menu-toggle { display: block; }
     
@@ -1090,6 +1169,7 @@ input[type="range"] {
         transition: right 0.3s ease;
         z-index: 1000;
         overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
     }
     
     [dir="rtl"] .nav-wrapper {
@@ -1102,6 +1182,11 @@ input[type="range"] {
     .nav-wrapper.open { right: 0; }
     [dir="rtl"] .nav-wrapper.open { left: 0; }
     
+    .nav-wrapper.open ~ .mobile-menu-toggle {
+        opacity: 0;
+        visibility: hidden;
+    }
+    
     .mobile-menu-close {
         display: block;
         position: absolute;
@@ -1110,10 +1195,17 @@ input[type="range"] {
     }
     [dir="rtl"] .mobile-menu-close { right: auto; left: 1.5rem; }
     
+    .main-nav {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    
     .nav-list {
         flex-direction: column;
         width: 100%;
         gap: 1.5rem;
+        flex-grow: 1;
     }
     
     .header-actions {
@@ -1148,6 +1240,13 @@ input[type="range"] {
     width: auto;
     object-fit: contain;
     margin: -15px -10px -15px -15px; /* scale up and pull closer to text */
+    transition: var(--transition);
+}
+
+/* Ensure logo is visible on dark backgrounds */
+.site-footer .logo-img,
+[data-theme="dark"] .logo-img {
+    filter: drop-shadow(0 0 15px rgba(253, 251, 247, 0.15)) drop-shadow(0 0 4px rgba(253, 251, 247, 0.3));
 }
 
 /* --- Image Placeholders --- */
